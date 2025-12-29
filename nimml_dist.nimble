@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.0.1"
+version       = "0.0.3"
 author        = "jasagiri"
 description   = "Distributed ML semantics, plans, and consistency models"
 license       = "MIT"
