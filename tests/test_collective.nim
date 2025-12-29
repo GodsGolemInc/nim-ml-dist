@@ -2,8 +2,8 @@
 
 import unittest
 import std/[strutils, tables]
-import nimml_core
-import ../src/nimml_dist/collective
+import ml_core
+import ../src/ml_dist/collective
 
 suite "Collective Spec":
   test "create all reduce sum":

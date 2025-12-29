@@ -7,12 +7,12 @@
 ## v0.0.3: Collective operations and consistency models
 ## v0.0.4: Worker abstraction and communication patterns
 
-import nimml_dist/semantics
-import nimml_dist/plan
-import nimml_dist/collective
-import nimml_dist/consistency
-import nimml_dist/worker
-import nimml_dist/communication
+import ml_dist/semantics
+import ml_dist/plan
+import ml_dist/collective
+import ml_dist/consistency
+import ml_dist/worker
+import ml_dist/communication
 
 export semantics
 export plan

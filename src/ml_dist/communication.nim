@@ -3,7 +3,7 @@
 ## Defines communication patterns and message types for distributed training.
 
 import std/[options, tables, strformat, times, math]
-import nimml_core
+import ml_core
 import collective
 
 type

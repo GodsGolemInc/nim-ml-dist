@@ -2,7 +2,7 @@
 
 import unittest
 import std/[options, times, strutils]
-import ../src/nimml_dist/worker
+import ../src/ml_dist/worker
 
 suite "Worker Config":
   test "create worker config":

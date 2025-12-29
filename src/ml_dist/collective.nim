@@ -3,7 +3,7 @@
 ## Defines collective operation specifications for distributed training.
 
 import std/[options, tables, times, strformat]
-import nimml_core
+import ml_core
 
 type
   CollectiveKind* = enum

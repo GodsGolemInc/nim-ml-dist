@@ -2,7 +2,7 @@
 
 import unittest
 import std/[options, tables, json, strutils]
-import ../src/nimml_dist/consistency
+import ../src/ml_dist/consistency
 
 suite "Staleness Policy":
   test "create default staleness policy":

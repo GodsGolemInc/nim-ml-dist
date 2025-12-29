@@ -2,8 +2,8 @@
 
 import unittest
 import std/[options, tables, strutils]
-import nimml_core
-import ../src/nimml_dist/communication
+import ml_core
+import ../src/ml_dist/communication
 
 suite "Message":
   test "create message":

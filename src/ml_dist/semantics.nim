@@ -4,7 +4,7 @@
 ## Clarifies what is the same and what differs from single-node training.
 
 import std/[strformat, strutils]
-import nimml_core
+import ml_core
 
 type
   # Aggregation

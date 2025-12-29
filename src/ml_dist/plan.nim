@@ -3,7 +3,7 @@
 ## Defines model and data partitioning plans for distributed training.
 
 import std/[options, strformat]
-import nimml_core
+import ml_core
 
 type
   PlanError* = object of CatchableError

@@ -2,8 +2,8 @@
 
 import unittest
 import std/[options, strutils]
-import nimml_core
-import ../src/nimml_dist/plan
+import ml_core
+import ../src/ml_dist/plan
 
 suite "Data Parallel Plan":
   test "create data parallel plan":

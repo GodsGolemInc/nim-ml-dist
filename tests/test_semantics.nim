@@ -2,8 +2,8 @@
 
 import unittest
 import std/[strutils]
-import nimml_core
-import ../src/nimml_dist/semantics
+import ml_core
+import ../src/ml_dist/semantics
 
 suite "Aggregation Semantics":
   test "create aggregation semantics":
